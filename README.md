@@ -1,9 +1,6 @@
 <h3 align="center">
-  💻 .NET Full Stack Developer &nbsp;|&nbsp; Angular &nbsp;|&nbsp; React &nbsp;|&nbsp; Cloud
+  💻 .NET Full Stack Developer &nbsp;|&nbsp; Angular &nbsp;|&nbsp; React &nbsp;|&nbsp; Aws
 </h3>
-<!-- Stylish Professional Banner -->
-<img width="1800" height="500" alt="Gemini_Generated_Image_kgbewwkgbewwkgbe" src="https://github.com/user-attachments/assets/96b643e6-8ec2-474a-b8d5-93407a8945c9" />
-
 ## ⚡ Tech Stack
 
 ### 💻 Backend
